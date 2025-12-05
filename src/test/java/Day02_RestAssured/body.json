@@ -1,0 +1,9 @@
+{
+  "name": "John",
+  "location": "India",
+  "phone": "98563215",
+  "courses": [
+    "Java",
+    "Selenium"
+  ]
+}

@@ -1,0 +1,19 @@
+notepad .gitignore
+
+# Maven
+target/
+test-output/
+surefire-reports/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
